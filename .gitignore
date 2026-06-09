@@ -1,0 +1,11 @@
+# Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Private Google API Key Files (CRITICAL: Do not remove these)
+credentials/
+token.json
+
+# Local Configuration
+.env
